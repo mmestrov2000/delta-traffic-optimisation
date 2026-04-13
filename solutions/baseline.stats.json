@@ -1,0 +1,32 @@
+{
+  "sim_time": 14399,
+  "dispatched": 5215,
+  "in_network": 0,
+  "arrived": 5215,
+  "stuck": 0,
+  "total_delay": 108109,
+  "arrived_delay": 108109,
+  "avg_delay_arrived": 20.73039309683605,
+  "top_congested": [
+    [
+      0.0,
+      3534
+    ],
+    [
+      0.0,
+      3533
+    ],
+    [
+      0.0,
+      3532
+    ],
+    [
+      0.0,
+      3531
+    ],
+    [
+      0.0,
+      3530
+    ]
+  ]
+}
